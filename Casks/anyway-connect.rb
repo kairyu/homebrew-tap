@@ -1,6 +1,6 @@
 cask "anyway-connect" do
-  version "1.0.3"
-  sha256 "3cf560515c32f7f0e2581e7bd54b1c6b7cebccba4850fffb2b67e269f61b2a39"
+  version "1.0.4"
+  sha256 "465d778e8c4fd59fce10af8f440b269963c5ad91a0b7d52c50cfbd058d93c2af"
 
   # No `verified:` parameter. Homebrew deprecated it — it warns on every `brew info`
   # — because the default check already covers this case: the URL's host and path are
