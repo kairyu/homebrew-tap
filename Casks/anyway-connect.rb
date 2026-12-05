@@ -1,6 +1,6 @@
 cask "anyway-connect" do
-  version "1.0.4"
-  sha256 "465d778e8c4fd59fce10af8f440b269963c5ad91a0b7d52c50cfbd058d93c2af"
+  version "1.0.5"
+  sha256 "5f63a3cb1c45b59c5c6aec6b06b8585bad8cde6a68edaa672a5be42e102d59e3"
 
   # No `verified:` parameter. Homebrew deprecated it — it warns on every `brew info`
   # — because the default check already covers this case: the URL's host and path are
@@ -15,6 +15,15 @@ cask "anyway-connect" do
     strategy :github_latest
   end
 
+  # The app updates itself with Sparkle. `auto_updates true` tells Homebrew so: `brew
+  # upgrade` compares the installed app's own version with the tap's and leaves it alone
+  # once the app has updated itself, and upgrades it as before if brew gets there first.
+  # `brew upgrade --greedy` always reinstalls. brew's own recorded version may lag the
+  # installed one by design.
+  #
+  # No blank line before depends_on: `brew style` puts auto_updates in depends_on's
+  # stanza group.
+  auto_updates true
   # The app drives an external openconnect binary; without one it launches but cannot
   # connect. vpnc-script comes from the same formula, along with thirteen transitive
   # dependencies of its own — gnutls, p11-kit, ca-certificates and so on — which is why
@@ -121,6 +130,8 @@ cask "anyway-connect" do
 
   zap trash: [
     "~/.config/anyway-connect",
+    "~/Library/Caches/me.kairyu.anywayconnect",
+    "~/Library/HTTPStorages/me.kairyu.anywayconnect",
     "~/Library/Preferences/me.kairyu.anywayconnect.plist",
   ]
 
