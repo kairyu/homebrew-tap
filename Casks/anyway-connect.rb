@@ -1,6 +1,6 @@
 cask "anyway-connect" do
-  version "1.0.7"
-  sha256 "ea4f6df70ee912909753018e7f8e45774e55ab7a95e71e1c93db43a3e8a84950"
+  version "1.0.8"
+  sha256 "369b72157402c414d898755cfac2495bd312e73ca659617c82b4180b74fada52"
 
   # No `verified:` parameter. Homebrew deprecated it — it warns on every `brew info`
   # — because the default check already covers this case: the URL's host and path are
@@ -134,6 +134,7 @@ cask "anyway-connect" do
 
   zap trash: [
     "~/.config/anyway-connect",
+    "~/Library/Application Support/me.kairyu.anywayconnect",
     "~/Library/Caches/me.kairyu.anywayconnect",
     "~/Library/HTTPStorages/me.kairyu.anywayconnect",
     "~/Library/Preferences/me.kairyu.anywayconnect.plist",
