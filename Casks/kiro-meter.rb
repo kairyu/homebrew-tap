@@ -1,6 +1,6 @@
 cask "kiro-meter" do
   version "1.0.0"
-  sha256 "f48581e4381c0d133fa2d47179bc50c040d63c458f41ea89002e8fd565503ace"
+  sha256 "5051bf608b4a9f3b13e0632f592049ecdca391c10d38fb3041b76e2cde7b2765"
 
   url "https://github.com/kairyu/kiro-meter/releases/download/v#{version}/KiroMeter-v#{version}.zip"
   name "Kiro Meter"
@@ -33,7 +33,7 @@ cask "kiro-meter" do
     window titles. macOS asks on first launch.
 
     It also needs its Kiro extension in every Kiro window. It offers to install
-    it on first launch (later: "Install Kiro Extension" in the menu-bar ghost's
+    it on first launch (later: "Install Kiro Extension" in the menu-bar icon's
     menu); then reload each Kiro window (Developer: Reload Window).
   EOS
 end
