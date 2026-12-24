@@ -1,6 +1,6 @@
 cask "kiro-meter" do
-  version "1.0.0"
-  sha256 "bd7ca3d0e4a8d2af8ad80dfa0c7b896988cf1f69652cb6af660fc6af93c4a3c4"
+  version "1.0.1"
+  sha256 "e0009050ff8ba3ae95ee8f8149296075306711fd9d81e5be43a7e4bf8b356ebd"
 
   url "https://github.com/kairyu/kiro-meter/releases/download/v#{version}/KiroMeter-v#{version}.zip"
   name "Kiro Meter"
